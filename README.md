@@ -9,17 +9,17 @@ This demo project includes unit tests for key parts of the app using Jest and Re
 
 ## Guideline
 
-- npm run dev \n
+- npm run dev <br>
   Starts the Next.js development server with Turbopack for fast HMR (Hot Module Reloading).
   Visit the app at http://localhost:3000
 
-- npm run test \n
+- npm run test <br>
   Runs Jest test suite once.
   Includes all unit tests for components, hooks, and utilities.
 
-- npm run test:watch \n
+- npm run test:watch <br>
   Runs Jest in watch mode → automatically re-runs tests when files change.
   Ideal for local development.
 
-- npm run test:ci \n
+- npm run test:ci <br>
   Runs Jest in CI mode with coverage reports (--coverage).
